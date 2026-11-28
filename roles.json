@@ -1,5 +1,46 @@
 [
 {
+"id": "ls:a52db0c1-d350-4198-a39f-785d617afe4e",
+"company": "Atoms",
+"title": "AI Research Intern",
+"location": "SF, Mountain View, CA",
+"url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
+"score": 5,
+"tier": "B",
+"posted": 1793118793,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "$70/hr",
+"bigco": false,
+"geo": "us",
+"found": 1795909904.4216452,
+"delivery": "board"
+},
+{
+"id": "ls:3dd830c0-913c-4f37-b36a-2299cf7df06b",
+"company": "The Allen Institute for AI",
+"title": "Research Intern - Open Ecosystem",
+"location": "Seattle, WA",
+"url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350",
+"score": 3,
+"tier": "B",
+"posted": 1793032970,
+"published": 0,
+"terms": [
+"Spring 2027",
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795909904.4216452,
+"delivery": "board"
+},
+{
 "id": "ls:e564ea1f-97d3-4cd1-99bd-c1445f56925a",
 "company": "Amperesand",
 "title": "AI/ML Engineer Intern",
