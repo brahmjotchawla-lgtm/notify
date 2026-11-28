@@ -1,5 +1,105 @@
 [
 {
+"id": "ls:e564ea1f-97d3-4cd1-99bd-c1445f56925a",
+"company": "Amperesand",
+"title": "AI/ML Engineer Intern",
+"location": "Sunnyvale, CA",
+"url": "https://job-boards.greenhouse.io/amperesand/jobs/4465899009",
+"score": 6,
+"tier": "B",
+"posted": 1792793199,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795890252.9188786,
+"delivery": "board"
+},
+{
+"id": "ls:a74692a7-dea9-40ba-855f-836ad85b566b",
+"company": "Atoms",
+"title": "Machine Learning/Artificial Intelligence Research Intern",
+"location": "SF, Mountain View, CA",
+"url": "https://job-boards.greenhouse.io/cssmerge/jobs/8909115002",
+"score": 2,
+"tier": "B",
+"posted": 1792707323,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "$70/hr",
+"bigco": false,
+"geo": "us",
+"found": 1795890252.9188786,
+"delivery": "board"
+},
+{
+"id": "ls:060c5b3e-72e6-4565-8196-5327e4baf243",
+"company": "Qualcomm",
+"title": "Applied AI Engineering Intern - Hardware Systems",
+"location": "Vancouver, BC, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721678733",
+"score": 6,
+"tier": "B",
+"posted": 1792678332,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795890252.9188786,
+"delivery": "board"
+},
+{
+"id": "ls:e637a804-a5ef-4f60-a280-dd56d1d6b377",
+"company": "Qualcomm",
+"title": "AI and DSP Applications Engineer Intern",
+"location": "Markham, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721686396",
+"score": 6,
+"tier": "B",
+"posted": 1792707975,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795890252.9188786,
+"delivery": "board"
+},
+{
+"id": "ls:167db85e-f882-442a-a140-67ddb1c5b800",
+"company": "Robert Bosch Venture Capital",
+"title": "Agentic AI Intern",
+"location": "Sunnyvale, CA",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000157483412",
+"score": 2,
+"tier": "B",
+"posted": 1792764614,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1795890252.9188786,
+"delivery": "board"
+},
+{
 "id": "ls:e0945d4c-fd78-4677-981a-b7cf12cea361",
 "company": "Inversion Space",
 "title": "AI & Internal Tools Software Engineer Intern",
