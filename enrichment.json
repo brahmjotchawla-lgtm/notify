@@ -14716,5 +14716,488 @@
 "pay": null,
 "core_fit": 8,
 "pay_range": null
+},
+"ls:a8d87113-aa75-4085-aa94-8b2b2fee847a": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 30.0,
+"core_fit": 1,
+"pay_range": [
+30.0,
+30.0
+]
+},
+"ls:6b257bab-c647-4853-8aa3-4ad9634b67fc": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:f015f687-d0c7-457d-b211-12b8b167fe60": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:daa09c11-0467-422f-9569-4d9ea490336c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 43.0,
+"core_fit": 4,
+"pay_range": [
+43.0,
+43.0
+]
+},
+"ls:cb97248f-6ae3-4ec9-ad6e-72e4f688e819": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 53.0,
+"core_fit": 0,
+"pay_range": [
+53.0,
+53.0
+]
+},
+"ls:af15f3fd-75c2-49a5-b6e4-2588f738ef9c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 40.0,
+"core_fit": 4,
+"pay_range": [
+40.0,
+40.0
+]
+},
+"ls:7b78d5a2-07b8-4f90-97d8-7e6ac683980c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 50.0,
+"core_fit": 1,
+"pay_range": [
+50.0,
+50.0
+]
+},
+"ls:57e7d759-c401-447e-9555-e80a8eb1261f": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 53.0,
+"core_fit": 1,
+"pay_range": [
+53.0,
+53.0
+]
+},
+"ls:95e6e9a2-6a90-4a42-8ecc-c899e3ccd385": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 2,
+"pay_range": null
+},
+"ls:a42c350f-1d9e-4ebd-90ae-b1ea9d081c5a": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": 47.5,
+"core_fit": 3,
+"pay_range": [
+45.0,
+50.0
+]
+},
+"ls:ffd308ae-0047-4f00-9033-765b3021b684": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:a3af265e-5644-4b07-b4f4-d9b853106138": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:09de125b-81fc-4aaf-abf4-9de34a890a79": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:d5e85bac-e66d-4ac0-9624-4882e3634ade": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:709f3b16-6eaa-4a0a-860f-b7256c4e9524": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:4949198a-9f8d-4f14-95e0-a77b50812c7f": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:2e7a7e4f-0095-41b4-bbda-747c6983d3b9": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:a6ba66a7-6432-4f62-87be-23264981b4e3": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:724d8d28-ef8b-46f7-ba87-c388f6f3c296": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:939451e2-8c78-4360-b92b-ed64ad9dbd93": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 1,
+"pay_range": null
+},
+"ls:f158d40c-7336-4126-86b0-37feccb18594": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:cfa7b300-9e9b-4998-8b65-1c07bef7e8a5": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:9899cc5e-cd33-4e2f-bb15-2a840111ad55": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:05ef4aa9-f0f1-4fb0-b395-911f1ca8fc2c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:c1b6a336-1f07-4e77-9682-cdb74fad5b71": {
+"clearance": false,
+"hw": false,
+"grad_bad": true,
+"grad_only": false,
+"pay": 27.44,
+"core_fit": 0,
+"pay_range": [
+23.26,
+31.62
+]
+},
+"ls:b0cd14b7-c677-4221-b6fb-e7a8d7035eff": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 5,
+"pay_range": null
+},
+"ls:ae87e9d7-6095-4858-ad45-3e454d66d799": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": 68.5,
+"core_fit": 10,
+"pay_range": [
+62.0,
+75.0
+]
+},
+"ls:c267ac77-cf36-46c9-8ade-0c7e564d152e": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"core_fit": 2,
+"pay_range": null
+},
+"ls:b80c73b2-8965-4d66-bb3b-ade96bd3a1f3": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": 68.5,
+"core_fit": 14,
+"pay_range": [
+62.0,
+75.0
+]
+},
+"ls:cb3d3d43-dec0-479f-bf5c-08c24c2f12fa": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 5,
+"pay_range": null
+},
+"ls:8cf12030-dee3-49e9-baaa-ea5dfb834537": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 4,
+"pay_range": null
+},
+"ls:23c15372-9632-404c-a541-af54e55a15f8": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 12,
+"pay_range": null
+},
+"ls:30a91fba-b828-4176-a249-7439c077b383": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:8ba99fbd-63b7-40d0-a543-94677e208bdd": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:cf9000e5-12f7-4f27-8411-ea80f63beb57": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": 28.0,
+"core_fit": 3,
+"pay_range": [
+28.0,
+28.0
+]
+},
+"ls:d263736b-e32b-4826-90b6-26e21a6d1a7d": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:86b2ddaa-e714-4fae-b3b3-de800fe55b2f": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:a26ba5e1-fcdf-4117-bd78-a30336274471": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:65b8d861-fb4d-40ef-9d90-fde59643e501": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:3fb3fe3f-5c74-4b1d-9353-c79b6d570a33": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:100a3877-0948-435a-a35c-03be89ef5d7f": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:3a112a1d-cf3e-4003-9e9c-a7b03b3b753a": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:7a1cd48c-673b-4540-99e2-41bf53c586d4": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:fe78548c-a1e1-4fcb-a85c-b5c7a51f9274": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:87dabf22-b43f-4dd2-8e18-6134d7bea23b": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:9c54d364-ad5f-46e0-ba72-7f990d2553c2": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:91392c37-e116-42a1-8566-d26fc39fd348": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:bd33ada7-01d7-4b42-afd3-dbfd56e9010e": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:ad5d553c-6809-4373-b13f-13a97a7b1f95": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:9ca75007-6dfd-46bb-a091-0b6ec78828a7": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }

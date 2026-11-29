@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:23c15372-9632-404c-a541-af54e55a15f8",
+"company": "Lucid Motors",
+"title": "AI & Data Intern - Applied AI/Machine Learning",
+"location": "Newark, CA",
+"url": "https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007",
+"score": 5,
+"tier": "B",
+"posted": 1795130683,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795991720.516998,
+"delivery": "default"
+},
+{
 "id": "ls:4457a3bc-0ce3-4869-9d13-4e66ef313c3b",
 "company": "NeuroSpark",
 "title": "AI Inference & Training Framework Engineer Intern",
