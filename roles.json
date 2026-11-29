@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:77ff658e-cabb-48be-9248-a271f5f898ff",
+"company": "ByteDance",
+"title": "Student Researcher Intern",
+"location": "Seattle, WA",
+"url": "https://jobs.bytedance.com/en/position/7623552947364317445/detail",
+"score": 3,
+"tier": "B",
+"posted": 1780610905,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795993514.1886578,
+"delivery": "board"
+},
+{
 "id": "ls:47e36cdc-aad6-4231-9d3b-7539e4a4bcd2",
 "company": "Artefact",
 "title": "AI Engineer Intern",
