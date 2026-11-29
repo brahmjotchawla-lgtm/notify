@@ -1,5 +1,145 @@
 [
 {
+"id": "ls:6a52bbeb-8e4d-4bdc-a47d-146909ee1af7",
+"company": "TikTok",
+"title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
+"location": "Seattle, WA",
+"url": "https://lifeattiktok.com/search/7694362230074673461",
+"score": 6,
+"tier": "B",
+"posted": 1792017957,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795987510.4038684,
+"delivery": "board"
+},
+{
+"id": "ls:5dc52d6c-5a68-444c-93ad-dada1108efae",
+"company": "TikTok",
+"title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
+"location": "Seattle, WA",
+"url": "https://lifeattiktok.com/search/7694362229701069109",
+"score": 6,
+"tier": "B",
+"posted": 1792017648,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795987510.4038684,
+"delivery": "board"
+},
+{
+"id": "ls:1f1d18f9-8668-4ea7-a440-7d72307228ff",
+"company": "Cambridge Consultants",
+"title": "AI Engineer Intern",
+"location": "United Kingdom",
+"url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101",
+"score": 6,
+"tier": "B",
+"posted": 1793637858,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1795987510.4038684,
+"delivery": "board"
+},
+{
+"id": "ls:70115b81-b4c5-4a64-8a6c-5b644608f906",
+"company": "ByteDance",
+"title": "Student Researcher - AI Foundation Model Infrastructure - Seed",
+"location": "San Jose, CA",
+"url": "https://jobs.bytedance.com/en/position/7673274910202988805/detail",
+"score": 5,
+"tier": "B",
+"posted": 1786601830,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795987510.4038684,
+"delivery": "board"
+},
+{
+"id": "ls:1077cb58-5992-4ad8-acb0-7980b9360baa",
+"company": "ByteDance",
+"title": "Student Researcher - Compiler - Seed Infra",
+"location": "San Jose, CA",
+"url": "https://jobs.bytedance.com/en/position/7670316084662339845/detail",
+"score": 3,
+"tier": "B",
+"posted": 1785892505,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795987510.4038684,
+"delivery": "board"
+},
+{
+"id": "ls:c17840ea-dbaa-48f3-91e0-91e44c35a02c",
+"company": "Qualcomm",
+"title": "SoC Engineering Intern",
+"location": "Markham, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721914045",
+"score": 4,
+"tier": "B",
+"posted": 1793662055,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795987510.4038684,
+"delivery": "board"
+},
+{
+"id": "ls:fb3a1722-d295-4e12-998b-a2815107d43c",
+"company": "Qualcomm",
+"title": "Deep Learning Research Intern",
+"location": "Markham, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721913898",
+"score": 3,
+"tier": "B",
+"posted": 1793662054,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795987510.4038684,
+"delivery": "board"
+},
+{
 "id": "gh:jumptrading:8052338",
 "company": "Jump Trading",
 "title": "Campus AI Research Engineer - Deep Learning (Intern)",
