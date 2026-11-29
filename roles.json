@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:03bd77d2-3d33-47c7-93cd-c8cc83b1d94f",
+"company": "ASM International",
+"title": "Product Intelligence Engineering Intern - AI/ML",
+"location": "Phoenix, AZ",
+"url": "https://www.asm.com/open-vacancies/?gh_jid=5029228101",
+"score": 6,
+"tier": "B",
+"posted": 1793938669,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795988717.6956398,
+"delivery": "board"
+},
+{
+"id": "ls:e33aa1d6-a247-4d85-88bb-0e5ab82df7d5",
+"company": "Qualcomm",
+"title": "Digital Design Engineer Intern - Interim Engineering Intern - Systems",
+"location": "Toronto, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446722005254",
+"score": 6,
+"tier": "B",
+"posted": 1794006790,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795988717.6956398,
+"delivery": "board"
+},
+{
 "id": "ls:d55e2c80-cc43-4f0d-b77b-2bb8884e57b0",
 "company": "TikTok",
 "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
