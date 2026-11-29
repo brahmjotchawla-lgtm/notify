@@ -1,58 +1,76 @@
-# Runs notify on GitHub's servers, no laptop needed. Cron floor is 5 min;
-# real-world latency is often 5-20 min under scheduler load. The private ntfy
-# topic lives in the NTFY_TOPIC repo secret, never in the code.
+# Runs notify on GitHub's servers, no laptop needed. The private ntfy topic lives
+# in the NTFY_TOPIC repo secret, never in the code.
+#
+# GitHub drops most high-frequency cron firings: a "*/5" schedule actually ran
+# every 5-10 HOURS here. So one run polls in a loop (every POLL_MIN minutes for
+# ~5.5h), then dispatches its own successor. The cron below is only a backstop that
+# restarts the chain if a run ever dies before handing off.
 name: notify
 
 on:
   schedule:
-    # Every 5 min (GitHub's floor), offset from :00 to dodge scheduler congestion.
-    - cron: "1-56/5 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
+# One run at a time. A cron firing during a loop waits as the single pending run;
+# when the loop hands off, the dispatch replaces it, so chains never multiply.
 concurrency:
   group: notify
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: write   # commit state
+  actions: write    # dispatch the successor run
+
+env:
+  POLL_MIN: 10       # minutes between passes
+  LOOP_MIN: 330      # stop looping after this; job hard cap is below
 
 jobs:
   watch:
     runs-on: ubuntu-latest
-    # A run takes ~1-2 min. Without a cap a hung source fetch holds the
-    # concurrency slot for GitHub's 6h default and every dispatch queues behind it.
-    timeout-minutes: 10
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
-      - name: Run watcher
-        run: python watch.py --once
+      # Each pass commits immediately: pushes already went out, so losing state means
+      # the next pass re-sends them. GitHub's git backend intermittently 500s; retry
+      # with backoff. In a rebase, -X theirs keeps THIS run's copy of a conflicting
+      # file: only Actions writes the state files and runs are serialized.
+      - name: Poll loop
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
-          # Set repo variable SKIP_ATS=1 once the Cloudflare worker owns the
-          # instant tier, so the same role doesn't alert from both systems.
           SKIP_ATS: ${{ vars.SKIP_ATS }}
-
-      # Pushes already went out, so losing this commit means the next run re-sends
-      # them. GitHub's git backend intermittently 500s ("fatal error in
-      # commit_refs"); retry with backoff, rebasing onto whatever landed meanwhile.
-      # In a rebase, -X theirs keeps THIS run's version of a conflicting file: only
-      # Actions writes the state files and runs are serialized, so this run's copy
-      # is the newest.
-      - name: Commit state (dedupe memory + roles board)
         run: |
           git config user.name "notify"
           git config user.email "actions@github.com"
-          git add seen.json enrichment.json state.json roles.json
-          git diff --staged --quiet && exit 0
-          git commit -q -m "state: $(date -u +%FT%TZ)"
-          for attempt in 1 2 3 4 5; do
-            git pull -q --rebase -X theirs && git push -q && exit 0
-            echo "push attempt $attempt failed; retrying"
-            sleep $((attempt * 10))
+          end=$(( $(date +%s) + LOOP_MIN * 60 ))
+          while :; do
+            start=$(date +%s)
+            # A hung source fetch must not eat the whole loop.
+            timeout 15m python watch.py --once || echo "pass failed (exit $?); continuing"
+            git add seen.json enrichment.json state.json roles.json
+            if ! git diff --staged --quiet; then
+              git commit -q -m "state: $(date -u +%FT%TZ)"
+              for attempt in 1 2 3 4 5; do
+                git pull -q --rebase -X theirs && git push -q && break
+                echo "push attempt $attempt failed; retrying"
+                sleep $((attempt * 10))
+              done
+            fi
+            next=$(( start + POLL_MIN * 60 ))
+            [ "$next" -ge "$end" ] && break
+            sleep $(( next > $(date +%s) ? next - $(date +%s) : 0 ))
           done
-          exit 1
+
+      # GITHUB_TOKEN may trigger workflow_dispatch (unlike push events), so the run
+      # can schedule its own successor. Runs even if the loop step failed.
+      - name: Hand off to next run
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run watch.yml --ref "${{ github.ref_name }}"

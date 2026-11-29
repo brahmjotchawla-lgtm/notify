@@ -633,7 +633,7 @@
   "\\bII\\b",
   "\\bIII\\b",
   "\\bIV\\b",
-  "\\bPhD\\b",
+  "\\bPhD\\b", "research scientist", "^research intern\\b", "doctoral", "post-?doc",
   "sales",
   "recruit",
   "marketing",

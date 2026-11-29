@@ -470,7 +470,11 @@ def extract_signals(desc, structured=None):
     if not desc:
         return {}
     grad_bad = False
-    m = re.search(r"(graduat|class of|degree by|complet\w+)[^.]{0,40}?\b20(25|26|27)\b([^.]{0,20})", desc, re.I)
+    # "complete" only counts next to a degree word: "complete a 12-week internship in
+    # Summer 2027" is the internship's dates, not a graduation deadline.
+    m = re.search(r"(graduat|class of|degree by|complet\w+\s+(?:of\s+)?(?:(?:your|their|a|the)\s+)?"
+                  r"(?:degree|program|studies|bachelor|undergrad))[^.]{0,40}?\b20(25|26|27)\b([^.]{0,20})",
+                  desc, re.I)
     if m:
         eligible = _ELIGIBLE_TAIL.search(m.group(3) or "") or re.search(r"\b2028\b", desc)
         grad_bad = not eligible
@@ -904,6 +908,10 @@ def classify(job, enrich, trace=None):
         note(f"relevance: resume fit {fit} >= {bar}{' (edge bar)' if edge else ''}")
     if sig.get("clearance"):
         note("DROP defense (clearance in description)"); return "drop", "defense-desc"
+    # Eligibility mismatch (graduates before 2028, or MS/PhD-only) is a hard drop on
+    # every source: demoting to Tier B still pushed target-grade roles.
+    if sig.get("grad_bad") or sig.get("grad_only"):
+        note("DROP grad/degree mismatch"); return "drop", "grad"
     # Gate on the TOP of a stated range: "$25-40/hr" can pay $40, so its midpoint
     # must not demote it. Cached entries without pay_range fall back to the midpoint.
     rng = sig.get("pay_range")
@@ -936,8 +944,6 @@ def classify(job, enrich, trace=None):
         # eligibility mismatch from the description still demotes (I graduate 2028).
         if geo != "us":
             note("TIER B (curated, non-US)"); return "B", score
-        if sig.get("grad_bad") or sig.get("grad_only"):
-            note("DROP curated, grad/degree mismatch"); return "drop", "grad"
         if not curated_relevant(title, company, job.get("desc_html") or job.get("desc") or ""):
             note("DROP curated, off-target function"); return "drop", "irrelevant"
         if not pay_ok(score):
@@ -952,7 +958,7 @@ def classify(job, enrich, trace=None):
         # strict term match would cap them at Tier B forever. A disqualifying season
         # was already dropped above; promote unless the description shows a hard
         # eligibility mismatch (I graduate 2028).
-        a_ok = not (sig.get("grad_bad") or sig.get("grad_only"))
+        a_ok = True   # grad/degree mismatches were dropped above
     if offlist:
         note("TIER B (off-list company, strong resume fit)"); return "B", score
     if score >= 3 and geo == "us" and a_ok and pay_ok(score):
@@ -972,7 +978,7 @@ def _load(path, default):
     return default
 
 
-LOGIC_VERSION = "bc-1"  # Brahmjot's fork: target-company gate  # bump when filter/scoring CODE changes -> forces a silent reseed
+LOGIC_VERSION = "bc-2"  # Brahmjot's fork: target-company gate  # bump when filter/scoring CODE changes -> forces a silent reseed
 # v2.6: added zapplyjobs low-latency feeds + Tier-B prompt-push.
 # v2.7: added registry-based auto-discovery of hardware/robotics boards; reseed so the
 # ~49 discovered boards' backlog seeds silently instead of flooding on first scan.
