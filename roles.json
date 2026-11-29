@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:e3bcb790-c388-46ce-8b5c-8c536b958af8",
+"company": "Huawei",
+"title": "Engineer Intern - AI",
+"location": "Vancouver, BC, Canada",
+"url": "https://huaweicanada.recruitee.com/o/intern-engineer-ai",
+"score": 6,
+"tier": "B",
+"posted": 1782153992,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1795990506.3098452,
+"delivery": "board"
+},
+{
+"id": "ls:775dd1f4-1211-4500-9c9e-8e8a47553158",
+"company": "Huawei",
+"title": "Intern Engineer - Game Engine System",
+"location": "Edmonton, AB, Canada",
+"url": "https://huaweicanada.recruitee.com/o/intern-engineer-game-engine-system",
+"score": 4,
+"tier": "B",
+"posted": 1780504219,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1795990506.3098452,
+"delivery": "board"
+},
+{
 "id": "ls:35deb214-2c24-48d6-997e-01fca6eab130",
 "company": "TikTok",
 "title": "Machine Learning Engineer Intern",
