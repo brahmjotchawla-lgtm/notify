@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:d55e2c80-cc43-4f0d-b77b-2bb8884e57b0",
+"company": "TikTok",
+"title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
+"location": "Seattle, WA",
+"url": "https://lifeattiktok.com/search/7679220954338494773",
+"score": 6,
+"tier": "B",
+"posted": 1792017648,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795988100.7011094,
+"delivery": "board"
+},
+{
+"id": "ls:41a64d96-46b9-4d28-8fc8-cd45e1c52362",
+"company": "Qualcomm",
+"title": "Display IP FPGA Emulation Intern",
+"location": "Markham, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721972361",
+"score": 4,
+"tier": "B",
+"posted": 1793845922,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795988100.7011094,
+"delivery": "board"
+},
+{
 "id": "ls:6a52bbeb-8e4d-4bdc-a47d-146909ee1af7",
 "company": "TikTok",
 "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
