@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:935c3dc5-adb9-4d56-8fa5-02526cd37a3d",
+"company": "Qualcomm",
+"title": "Deep Learning Research Intern - Interim Engineering Intern - Systems",
+"location": "Markham, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721828828",
+"score": 6,
+"tier": "B",
+"posted": 1793226130,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795925317.3987203,
+"delivery": "board"
+},
+{
+"id": "ls:af5f9d69-9892-4e3a-84cb-d8faaa3b9a56",
+"company": "Qualcomm",
+"title": "Camera Design Engineering Intern",
+"location": "Vancouver, BC, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721829439",
+"score": 4,
+"tier": "B",
+"posted": 1793226135,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795925317.3987203,
+"delivery": "board"
+},
+{
 "id": "ls:a52db0c1-d350-4198-a39f-785d617afe4e",
 "company": "Atoms",
 "title": "AI Research Intern",
