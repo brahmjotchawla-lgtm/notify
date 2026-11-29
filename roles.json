@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:47e36cdc-aad6-4231-9d3b-7539e4a4bcd2",
+"company": "Artefact",
+"title": "AI Engineer Intern",
+"location": "NYC",
+"url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958074002",
+"score": 6,
+"tier": "B",
+"posted": 1795393389,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795992910.9611864,
+"delivery": "default"
+},
+{
+"id": "ls:a8cb5ac6-a7fe-44a7-80a9-e11ab5ca605a",
+"company": "Bandwidth",
+"title": "Software Engineer Intern",
+"location": "Raleigh, NC",
+"url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414426",
+"score": 4,
+"tier": "B",
+"posted": 1795570840,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795992910.9611864,
+"delivery": "default"
+},
+{
 "id": "ls:23c15372-9632-404c-a541-af54e55a15f8",
 "company": "Lucid Motors",
 "title": "AI & Data Intern - Applied AI/Machine Learning",
