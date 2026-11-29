@@ -1,5 +1,125 @@
 [
 {
+"id": "ls:bfa01257-724c-4c7e-9a32-1bd1a99d9b9e",
+"company": "Two Six Technologies",
+"title": "Systems Software Engineer Intern",
+"location": "Arlington County, Arlington, VA",
+"url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
+"score": 6,
+"tier": "B",
+"posted": 1793283993,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795958422.8460507,
+"delivery": "board"
+},
+{
+"id": "ls:731387ea-2289-40aa-aea5-79c9c4242f67",
+"company": "AiDash",
+"title": "Software Engineer Intern - Backend",
+"location": "Palo Alto, CA",
+"url": "https://job-boards.greenhouse.io/aidashinc/jobs/4436057009",
+"score": 6,
+"tier": "B",
+"posted": 1792111535,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795958422.8460507,
+"delivery": "board"
+},
+{
+"id": "ls:51857daa-a08e-4fc3-b2a7-48385a53d13c",
+"company": "ByteDance",
+"title": "Research Scientist Intern - Video and Edge - Multimedia Lab",
+"location": "San Jose, CA",
+"url": "https://jobs.bytedance.com/en/position/7702155940239264005/detail",
+"score": 0,
+"tier": "B",
+"posted": 1793400052,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1795958422.8460507,
+"delivery": "board"
+},
+{
+"id": "ls:531fea3a-bf3a-4e79-b5bf-954e65b50b3c",
+"company": "Qualcomm",
+"title": "Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems",
+"location": "Markham, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721858024",
+"score": 6,
+"tier": "B",
+"posted": 1793312674,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795958422.8460507,
+"delivery": "board"
+},
+{
+"id": "ls:38434b2b-bfda-48cf-ad0e-25b8565b11c2",
+"company": "Qualcomm",
+"title": "Soft IP Engineer Co-op Intern",
+"location": "Ottawa, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446721862542",
+"score": 4,
+"tier": "B",
+"posted": 1793322411,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1795958422.8460507,
+"delivery": "board"
+},
+{
+"id": "ls:58a9812d-8e33-46c1-81a1-e772332c7dc4",
+"company": "Toyota Research Institute",
+"title": "Human Interactive Driving Research Intern - World Models",
+"location": "Los Altos, CA",
+"url": "https://jobs.lever.co/tri/828d98d0-f914-404f-b537-5d05236128bb/apply",
+"score": 0,
+"tier": "B",
+"posted": 1793314313,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "$65/hr",
+"bigco": true,
+"geo": "us",
+"found": 1795958422.8460507,
+"delivery": "board"
+},
+{
 "id": "ls:935c3dc5-adb9-4d56-8fa5-02526cd37a3d",
 "company": "Qualcomm",
 "title": "Deep Learning Research Intern - Interim Engineering Intern - Systems",
