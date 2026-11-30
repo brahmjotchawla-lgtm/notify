@@ -17500,5 +17500,14 @@
 "pay": null,
 "core_fit": 1,
 "pay_range": null
+},
+"wd:nvidia:/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 7,
+"pay_range": null
 }
 }
