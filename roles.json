@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:5d7a36c9-6915-469a-9e0d-5d9f20713b84",
+"company": "Amazon",
+"title": "Software Developer Engineer Intern",
+"location": "San Jose, CA, San Jos\u00e9 Province, San Jos\u00e9, Costa Rica",
+"url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+"score": 4,
+"tier": "A",
+"posted": 1796079878,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1796081989.2899346,
+"delivery": "default"
+},
+{
+"id": "ls:97313dbe-1dd3-42dd-9223-022a2318d726",
+"company": "Intuitive Surgical",
+"title": "AI/ML Engineer Intern",
+"location": "Sunnyvale, CA",
+"url": "https://jobs.smartrecruiters.com/Intuitive/744000164381059",
+"score": 6,
+"tier": "B",
+"posted": 1796065270,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1796081989.2899346,
+"delivery": "default"
+},
+{
 "id": "wd:nvidia:/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
 "company": "NVIDIA",
 "title": "Hardware Applications Engineering Intern, Physical AI \u2013 Summer 2027",
