@@ -18091,5 +18091,161 @@
 "pay": null,
 "core_fit": 2,
 "pay_range": null
+},
+"gh:robinhood:8417892": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8383411": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": 26.825,
+"core_fit": 2,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8421058": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8421861": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 1,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8383312": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": 26.825,
+"core_fit": 6,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8430292": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8421830": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 2,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8415762": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8412547": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 4,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8421891": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8406644": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8422091": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"gh:robinhood:8417735": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
 }
 }
