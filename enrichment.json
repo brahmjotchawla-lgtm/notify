@@ -18385,5 +18385,14 @@
 "pay": null,
 "core_fit": 3,
 "pay_range": null
+},
+"wd:nvidia:/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"core_fit": 10,
+"pay_range": null
 }
 }
