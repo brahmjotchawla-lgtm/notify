@@ -18082,5 +18082,14 @@
 "pay": null,
 "core_fit": 7,
 "pay_range": null
+},
+"wd:nvidia:/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 2,
+"pay_range": null
 }
 }
