@@ -18376,5 +18376,14 @@
 24.65,
 29.0
 ]
+},
+"gh:andurilindustries:5313298007": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 3,
+"pay_range": null
 }
 }
