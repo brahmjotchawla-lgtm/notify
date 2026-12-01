@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:10af6a66-8225-476b-a6ae-500925e3e838",
+"company": "Uber Freight",
+"title": "Software Engineer Intern - Summer 2027",
+"location": "Chicago, IL",
+"url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
+"score": 7,
+"tier": "A",
+"posted": 1796086425,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1796092904.2488005,
+"delivery": "default"
+},
+{
 "id": "ls:5d7a36c9-6915-469a-9e0d-5d9f20713b84",
 "company": "Amazon",
 "title": "Software Developer Engineer Intern",
