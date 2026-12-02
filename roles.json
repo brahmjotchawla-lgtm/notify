@@ -1,5 +1,65 @@
 [
 {
+"id": "ls:2934ddc8-7aba-45e4-a893-11655358fe29",
+"company": "Engelhart",
+"title": "AI & Agentic Platform Intern",
+"location": "London, UK",
+"url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849",
+"score": 5,
+"tier": "B",
+"posted": 1796146983,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1796170023.2424016,
+"delivery": "board"
+},
+{
+"id": "ls:f7680ba5-f715-4196-b3a1-2142bd71a8a2",
+"company": "Engelhart",
+"title": "Data Engineer Intern",
+"location": "London, UK",
+"url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171",
+"score": 4,
+"tier": "B",
+"posted": 1796147022,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1796170023.2424016,
+"delivery": "board"
+},
+{
+"id": "ls:3ad575d4-f04c-4932-adab-09d4c4467844",
+"company": "NVIDIA",
+"title": "Deep Learning Applied Research Intern",
+"location": "Toronto, ON, Canada",
+"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+"score": 3,
+"tier": "B",
+"posted": 1796083200,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1796170023.2424016,
+"delivery": "board"
+},
+{
 "id": "ls:a42c08df-6da1-4ea8-90a9-c393162acdc4",
 "company": "Moloco",
 "title": "Machine Learning Engineer Intern",
