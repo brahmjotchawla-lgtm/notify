@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:7ff6d6a6-f7ff-4002-a487-3495a7a1513a",
+"company": "Apple",
+"title": "Adaptive Modeling Speech Intern",
+"location": "Cambridge, UK",
+"url": "https://jobs.apple.com/en-us/details/200697450",
+"score": 3,
+"tier": "B",
+"posted": 1796227134,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1796229611.7143667,
+"delivery": "board"
+},
+{
 "id": "wd:nvidia:/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1",
 "company": "NVIDIA",
 "title": "Developer Technology Intern, AI SoC Performance - 2027",
