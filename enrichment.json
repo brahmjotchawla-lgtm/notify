@@ -18823,5 +18823,14 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"wd:nvidia:/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 16,
+"pay_range": null
 }
 }
