@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:8a4958f8-39fa-460d-aee3-431f86156db1",
+"company": "Podium",
+"title": "Software Engineer Intern",
+"location": "Lehi, UT",
+"url": "https://job-boards.greenhouse.io/podium81/jobs/8396524",
+"score": 4,
+"tier": "B",
+"posted": 1796251634,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1796258531.2106218,
+"delivery": "default"
+},
+{
+"id": "ls:9bd2e02f-60c4-4082-a651-e2c2b25649cb",
+"company": "Qualcomm",
+"title": "AI/ML Research Intern - Autonomous Agents",
+"location": "Markham, ON, Canada",
+"url": "https://qualcomm.eightfold.ai/careers/job/446722470696",
+"score": 5,
+"tier": "B",
+"posted": 1796256219,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1796258531.2106218,
+"delivery": "board"
+},
+{
 "id": "ls:b7368293-9c8c-4b02-8787-dddbcf2af626",
 "company": "Affirm",
 "title": "Software Engineer Intern - Machine Learning",
