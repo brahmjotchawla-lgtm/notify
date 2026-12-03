@@ -19147,5 +19147,32 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"ls:1c294ea9-e69f-4a7d-af06-b96b674ac512": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 3,
+"pay_range": null
+},
+"ls:cb8f485a-9a60-4aec-b3d1-e0c649be1d73": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"core_fit": 24,
+"pay_range": null
+},
+"ls:5524e1b5-0e5b-40a8-bbfb-ffa35353377b": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 7,
+"pay_range": null
 }
 }
