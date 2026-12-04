@@ -1,5 +1,23 @@
 [
 {
+"id": "at:https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+"company": "Amazon",
+"title": "Software Engineering Intern",
+"location": "",
+"url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+"score": 4,
+"tier": "B",
+"posted": 1796396407.0,
+"published": 0,
+"terms": null,
+"season": "",
+"pay": "",
+"bigco": true,
+"geo": "unknown",
+"found": 1796397018.3727357,
+"delivery": "default"
+},
+{
 "id": "ls:9e249b8e-6ce3-406a-8e73-a8a498313a51",
 "company": "Solidigm",
 "title": "AI Software Engineer Intern",
