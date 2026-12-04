@@ -19291,5 +19291,62 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"ls:cd9a9dea-bbcd-4793-b6b4-a65c46522966": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:ca81a621-2f36-49ca-a53c-8b2ade452ded": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 25.0,
+"core_fit": 4,
+"pay_range": [
+25.0,
+25.0
+]
+},
+"ls:9aa07028-b182-4cbc-9c52-3aa711939c74": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:30183857-b7a3-4985-b6f2-d8db104f0ae1": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:9e249b8e-6ce3-406a-8e73-a8a498313a51": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 16,
+"pay_range": null
+},
+"ls:e1413004-a2f7-419b-a867-841a5275d405": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 5,
+"pay_range": null
 }
 }
