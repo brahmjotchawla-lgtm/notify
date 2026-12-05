@@ -1,5 +1,26 @@
 [
 {
+"id": "ls:0d2bd3a7-91bf-4324-869e-7ff7667cc830",
+"company": "Coherent",
+"title": "Electrical Engineer Intern",
+"location": "Fremont, CA",
+"url": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423",
+"score": 4,
+"tier": "A",
+"posted": 1796427971,
+"published": 0,
+"terms": [
+"Spring 2027",
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1796429489.2926939,
+"delivery": "high"
+},
+{
 "id": "at:https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
 "company": "Amazon",
 "title": "Software Engineering Intern",
