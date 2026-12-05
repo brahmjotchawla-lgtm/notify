@@ -19792,5 +19792,23 @@
 23.15,
 29.18
 ]
+},
+"ls:f43aa93b-60a2-4c8c-b8f9-498eaf454462": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:995ba91f-8102-46b9-81d5-8a32b039f28e": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
