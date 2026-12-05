@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:de926b0a-99e7-4dbd-94cd-334ec565be9f",
+"company": "Citadel",
+"title": "Sector Data Scientist Intern",
+"location": "NYC",
+"url": "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/",
+"score": 3,
+"tier": "A",
+"posted": 1786401263,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1796431349.0130465,
+"delivery": "board"
+},
+{
 "id": "ls:0d2bd3a7-91bf-4324-869e-7ff7667cc830",
 "company": "Coherent",
 "title": "Electrical Engineer Intern",
@@ -10487,26 +10507,6 @@
 "published": 1793192075.0,
 "terms": null,
 "season": "",
-"pay": "",
-"bigco": false,
-"geo": "us",
-"found": 0,
-"delivery": "board"
-},
-{
-"id": "ls:de926b0a-99e7-4dbd-94cd-334ec565be9f",
-"company": "Citadel",
-"title": "Sector Data Scientist Intern",
-"location": "NYC",
-"url": "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/",
-"score": 3,
-"tier": "A",
-"posted": 1786401263,
-"published": 0,
-"terms": [
-"Summer 2027"
-],
-"season": "Summer 2027",
 "pay": "",
 "bigco": false,
 "geo": "us",
