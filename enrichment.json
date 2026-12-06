@@ -20053,5 +20053,14 @@
 29.0,
 49.0
 ]
+},
+"ls:14de3c35-e9be-473f-8731-cc251ccaaa07": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
