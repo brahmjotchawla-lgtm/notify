@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:cc498de5-5a4f-4bc7-9742-a133afaa8570",
+"company": "Intercontinental Exchange",
+"title": "Agentic AI Data Science Intern",
+"location": "Jacksonville, FL",
+"url": "https://careers-ice.icims.com/jobs/14070/job?mobile=true&needsRedirect=false",
+"score": 5,
+"tier": "B",
+"posted": 1792713600,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1796659342.4762714,
+"delivery": "board"
+},
+{
 "id": "ls:8f0b7693-f7fc-444b-ac02-ab871daa7d78",
 "company": "Apple",
 "title": "Character Animation with Neural Networks Intern",
