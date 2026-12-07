@@ -20080,5 +20080,17 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"gh:togetherai:5238460007": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 64.0,
+"core_fit": 7,
+"pay_range": [
+58.0,
+70.0
+]
 }
 }
