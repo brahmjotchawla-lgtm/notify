@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:68caa801-ba48-4584-94dd-655e4aa29e97",
+"company": "Microsoft",
+"title": "Software Engineer Intern - CoreAI",
+"location": "SF, Redmond, WA, NYC",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+"score": 4,
+"tier": "A",
+"posted": 1796638611,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1796640086.6462638,
+"delivery": "default"
+},
+{
 "id": "gh:togetherai:5238460007",
 "company": "Together AI",
 "title": "Systems Research Engineer Intern - GPU Programming (Summer 2027)",

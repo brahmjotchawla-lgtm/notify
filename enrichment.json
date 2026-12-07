@@ -20092,5 +20092,14 @@
 58.0,
 70.0
 ]
+},
+"ls:68caa801-ba48-4584-94dd-655e4aa29e97": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 5,
+"pay_range": null
 }
 }
