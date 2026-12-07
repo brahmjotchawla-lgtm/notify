@@ -20137,5 +20137,14 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"gh:pinterest:8443043": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 2,
+"pay_range": null
 }
 }
