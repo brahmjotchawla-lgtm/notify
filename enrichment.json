@@ -20128,5 +20128,14 @@
 "pay": null,
 "core_fit": 8,
 "pay_range": null
+},
+"ls:0b9bc238-c2f8-4a21-bab3-763ddfe3d051": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
