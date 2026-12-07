@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:8f0b7693-f7fc-444b-ac02-ab871daa7d78",
+"company": "Apple",
+"title": "Character Animation with Neural Networks Intern",
+"location": "London, UK",
+"url": "https://jobs.apple.com/en-us/details/200697249",
+"score": 3,
+"tier": "B",
+"posted": 1796657067,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1796658160.6142492,
+"delivery": "board"
+},
+{
 "id": "ls:68caa801-ba48-4584-94dd-655e4aa29e97",
 "company": "Microsoft",
 "title": "Software Engineer Intern - CoreAI",

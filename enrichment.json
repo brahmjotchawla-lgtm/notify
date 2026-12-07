@@ -20101,5 +20101,14 @@
 "pay": null,
 "core_fit": 5,
 "pay_range": null
+},
+"ls:8f0b7693-f7fc-444b-ac02-ab871daa7d78": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 2,
+"pay_range": null
 }
 }
