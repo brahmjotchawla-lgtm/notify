@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:326733c0-ef81-49fc-8ebe-ea1610abe441",
+"company": "Amazon",
+"title": "ASIC Engineer Intern",
+"location": "Cupertino, CA",
+"url": "https://amazon.jobs/en/jobs/10532796/asic-engineer",
+"score": 4,
+"tier": "A",
+"posted": 1796771167,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1796773163.4372709,
+"delivery": "default"
+},
+{
 "id": "gh:waymo:8464008",
 "company": "Waymo",
 "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
