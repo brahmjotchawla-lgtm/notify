@@ -1,5 +1,23 @@
 [
 {
+"id": "gh:waymo:8465430",
+"company": "Waymo",
+"title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+"location": "Mountain View, California, United States",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+"score": 6,
+"tier": "A",
+"posted": 1796845110.0,
+"published": 1796845110.0,
+"terms": null,
+"season": "",
+"pay": "$60/hr",
+"bigco": false,
+"geo": "us",
+"found": 1796845367.1218057,
+"delivery": "high"
+},
+{
 "id": "ls:326733c0-ef81-49fc-8ebe-ea1610abe441",
 "company": "Amazon",
 "title": "ASIC Engineer Intern",
