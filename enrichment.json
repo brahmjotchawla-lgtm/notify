@@ -21715,5 +21715,14 @@
 17.5,
 27.0
 ]
+},
+"ls:f2bde32f-842d-4782-9dd7-eca0e954172b": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
