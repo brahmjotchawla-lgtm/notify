@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:96b5f520-8a78-452a-862e-1f113301e835",
+"company": "Smartsheet",
+"title": "Software Engineer Intern - Agent Engineering",
+"location": "Bellevue, WA",
+"url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
+"score": 6,
+"tier": "B",
+"posted": 1796841310,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "$40/hr",
+"bigco": false,
+"geo": "us",
+"found": 1796862824.8770857,
+"delivery": "default"
+},
+{
 "id": "ls:f18fa1ab-80b4-44d0-8b46-711de826394f",
 "company": "Forward Networks",
 "title": "AI Engineering Intern",
