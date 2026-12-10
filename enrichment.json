@@ -21829,5 +21829,59 @@
 28.0,
 28.0
 ]
+},
+"gh:robinhood:8193710": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
+},
+"ls:3f2d6d93-2749-4b8c-a30f-84a3b6db63be": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:70becc30-f817-4f97-8c29-6199657a38bf": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 40.0,
+"core_fit": 2,
+"pay_range": [
+40.0,
+40.0
+]
+},
+"ls:77fdde56-d20b-48fa-b9e0-1b9d7c4819f0": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 4,
+"pay_range": null
+},
+"ls:8567866e-8665-4470-9756-de5bb522405e": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 30.7,
+"core_fit": 1,
+"pay_range": [
+30.7,
+30.7
+]
 }
 }
