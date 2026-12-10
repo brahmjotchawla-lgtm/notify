@@ -21685,5 +21685,23 @@
 20.0,
 20.0
 ]
+},
+"ls:66d450d2-ffd0-458d-990b-a4e317c115b9": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:1e306da7-c943-41c5-a50a-ab98f3399d60": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
