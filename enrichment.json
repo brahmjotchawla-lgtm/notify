@@ -21817,5 +21817,17 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"gh:spacex:8694573002": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 28.0,
+"core_fit": 0,
+"pay_range": [
+28.0,
+28.0
+]
 }
 }
