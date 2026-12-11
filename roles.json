@@ -1,5 +1,85 @@
 [
 {
+"id": "ls:aa64db80-cd77-47fd-aab6-aaa9e2c1f5f6",
+"company": "Huawei",
+"title": "Engineer Intern - ML Infrastructure",
+"location": "Waterloo, ON, Canada",
+"url": "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure",
+"score": 6,
+"tier": "B",
+"posted": 1796997763,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1797005004.9439754,
+"delivery": "board"
+},
+{
+"id": "ls:8dd52ccb-e85f-4581-be99-8d272bc23c10",
+"company": "Huawei",
+"title": "Engineer Intern - Inference Runtime",
+"location": "Waterloo, ON, Canada",
+"url": "https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime",
+"score": 6,
+"tier": "B",
+"posted": 1796997736,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1797005004.9439754,
+"delivery": "board"
+},
+{
+"id": "ls:1d6c6f42-c605-4538-a877-4cbbea0649fb",
+"company": "Huawei",
+"title": "Engineer Intern - AI Evaluation",
+"location": "Waterloo, ON, Canada",
+"url": "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation",
+"score": 6,
+"tier": "B",
+"posted": 1796997713,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1797005004.9439754,
+"delivery": "board"
+},
+{
+"id": "ls:73f23d91-6cec-42d3-be4d-2b78040edbac",
+"company": "Huawei",
+"title": "Engineer Intern - GPU Performance",
+"location": "Waterloo, ON, Canada",
+"url": "https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance",
+"score": 4,
+"tier": "B",
+"posted": 1796997685,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1797005004.9439754,
+"delivery": "board"
+},
+{
 "id": "ls:b19bf617-b366-4afb-8982-916f11242630",
 "company": "TikTok",
 "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
