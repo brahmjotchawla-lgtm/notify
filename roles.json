@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:df226923-4497-4c73-a072-c750cebc6585",
+"company": "Amazon",
+"title": "Applied Scientist Intern",
+"location": "Seattle, WA",
+"url": "https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
+"score": 3,
+"tier": "A",
+"posted": 1796945864,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1796947796.891689,
+"delivery": "default"
+},
+{
 "id": "ls:96b5f520-8a78-452a-862e-1f113301e835",
 "company": "Smartsheet",
 "title": "Software Engineer Intern - Agent Engineering",
