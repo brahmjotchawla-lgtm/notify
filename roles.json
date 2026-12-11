@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:ae5814c4-9128-403f-b1e8-c419e986235f",
+"company": "Synopsys",
+"title": "Agentic AI Intern",
+"location": "Sunnyvale, CA",
+"url": "https://synopsys.avature.net/careers/JobDetail/20082",
+"score": 5,
+"tier": "B",
+"posted": 1797031371,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797032074.4180803,
+"delivery": "default"
+},
+{
 "id": "gh:akunacapital:8021481",
 "company": "Akuna Capital",
 "title": "Quantitative Development & Strategy Intern, Summer 2027",
