@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:fddb03c4-5ab3-4b23-9752-167fada38094",
+"company": "Planet Labs",
+"title": "Software Engineer Intern - Enterprise AI",
+"location": "SF",
+"url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+"score": 6,
+"tier": "B",
+"posted": 1796951670,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1796956777.422286,
+"delivery": "default"
+},
+{
 "id": "ls:df226923-4497-4c73-a072-c750cebc6585",
 "company": "Amazon",
 "title": "Applied Scientist Intern",
