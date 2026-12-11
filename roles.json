@@ -1,5 +1,28 @@
 [
 {
+"id": "ls:f4e4dde0-3bcd-459d-af05-55e17d869e79",
+"company": "Amazon",
+"title": "Software Development Engineer Intern",
+"location": "Edinburgh, UK",
+"url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+"score": 4,
+"tier": "B",
+"posted": 1797005001,
+"published": 0,
+"terms": [
+"Winter 2027",
+"Spring 2027",
+"Summer 2027",
+"Fall 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1797007390.9008474,
+"delivery": "board"
+},
+{
 "id": "ls:aa64db80-cd77-47fd-aab6-aaa9e2c1f5f6",
 "company": "Huawei",
 "title": "Engineer Intern - ML Infrastructure",
