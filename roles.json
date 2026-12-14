@@ -1,5 +1,23 @@
 [
 {
+"id": "gh:figureai:4736285006",
+"company": "Figure",
+"title": "Systems Integration Engineer Intern",
+"location": "San Jose, CA",
+"url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+"score": 6,
+"tier": "A",
+"posted": 1797274977.0,
+"published": 1797274977.0,
+"terms": null,
+"season": "",
+"pay": "$40-45/hr",
+"bigco": false,
+"geo": "us",
+"found": 1797275343.2492285,
+"delivery": "high"
+},
+{
 "id": "ls:c5a07d4c-20ae-49e9-a71b-b6381caa54b0",
 "company": "SAS",
 "title": "AI and Data Science Intern",

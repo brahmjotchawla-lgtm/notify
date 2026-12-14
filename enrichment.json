@@ -23107,5 +23107,44 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"gh:figureai:4736285006": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"core_fit": 2,
+"pay_range": [
+40.0,
+45.0
+]
+},
+"ls:a8194222-a2eb-4db4-961b-775abbc26e40": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:6634e5c1-fa2e-4c1e-a289-425c2da54669": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:8450f47c-0f03-4ab0-8f8a-90fd5c4e6302": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 1,
+"pay_range": null
 }
 }
