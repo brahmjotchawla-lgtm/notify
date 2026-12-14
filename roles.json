@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:c5a07d4c-20ae-49e9-a71b-b6381caa54b0",
+"company": "SAS",
+"title": "AI and Data Science Intern",
+"location": "Marlow, UK",
+"url": "https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false",
+"score": 5,
+"tier": "B",
+"posted": 1796169600,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1797248212.0080297,
+"delivery": "board"
+},
+{
 "id": "ls:ae5814c4-9128-403f-b1e8-c419e986235f",
 "company": "Synopsys",
 "title": "Agentic AI Intern",
