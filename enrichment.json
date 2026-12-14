@@ -23197,5 +23197,17 @@
 23.0,
 25.0
 ]
+},
+"gh:robinhood:8142961": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 0,
+"pay_range": [
+24.65,
+29.0
+]
 }
 }
