@@ -1,5 +1,83 @@
 [
 {
+"id": "gh:andurilindustries:5291693007",
+"company": "Anduril Industries",
+"title": "2027 Operational Support Specialist Intern",
+"location": "Quincy, Massachusetts, United States",
+"url": "https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007",
+"score": 3,
+"tier": "A",
+"posted": 1797291354.0,
+"published": 1797291354.0,
+"terms": null,
+"season": "",
+"pay": "$40-55/hr",
+"bigco": false,
+"geo": "us",
+"found": 1797291625.4822624,
+"delivery": "high"
+},
+{
+"id": "ls:a5968f64-0370-4af4-bd95-bf605c8acdb7",
+"company": "Mistral AI",
+"title": "Applied Scientist Intern",
+"location": "Palo Alto, CA, SF, NYC",
+"url": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e/application?embed=true",
+"score": 3,
+"tier": "A",
+"posted": 1797206400,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797291625.4822624,
+"delivery": "high"
+},
+{
+"id": "ls:84b77d7a-10d6-45f0-bbf6-f0203ccf011d",
+"company": "Toll Brothers",
+"title": "Applied AI Engineer Intern",
+"location": "Fort Washington, PA",
+"url": "https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false",
+"score": 6,
+"tier": "B",
+"posted": 1797206400,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797291625.4822624,
+"delivery": "default"
+},
+{
+"id": "ls:8e24bae5-f4f5-45b7-9318-69c3198cdc85",
+"company": "Toll Brothers",
+"title": "Software Engineer Intern",
+"location": "Fort Washington, PA",
+"url": "https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false",
+"score": 4,
+"tier": "B",
+"posted": 1797206400,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797291625.4822624,
+"delivery": "default"
+},
+{
 "id": "gh:figureai:4736285006",
 "company": "Figure",
 "title": "Systems Integration Engineer Intern",
