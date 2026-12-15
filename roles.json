@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:d1ce89b6-8753-424e-9133-0256a822e657",
+"company": "Meta",
+"title": "Research Science Intern - Optimization and ML",
+"location": "Redmond, WA",
+"url": "https://www.metacareers.com/jobs/1209043004893414",
+"score": 5,
+"tier": "A",
+"posted": 1797361631,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797363254.7976928,
+"delivery": "default"
+},
+{
+"id": "ls:3c5a00a9-c557-474e-b553-5026464a29a4",
+"company": "Meta",
+"title": "Optical Engineer Intern - AR Display Engines",
+"location": "Redmond, WA",
+"url": "https://www.metacareers.com/jobs/3579602805553049",
+"score": 4,
+"tier": "A",
+"posted": 1797361634,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797363254.7976928,
+"delivery": "default"
+},
+{
 "id": "ls:4869624f-5128-424d-9ea8-ce6f1d84c14b",
 "company": "Microsoft",
 "title": "Applied Scientist Intern - Robust Multi-Person Detection",
