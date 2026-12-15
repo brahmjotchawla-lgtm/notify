@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:4869624f-5128-424d-9ea8-ce6f1d84c14b",
+"company": "Microsoft",
+"title": "Applied Scientist Intern - Robust Multi-Person Detection",
+"location": "Cambridge, UK",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
+"score": 3,
+"tier": "B",
+"posted": 1797350782,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1797353050.3190846,
+"delivery": "board"
+},
+{
+"id": "ls:42dbd7a1-2ce9-49d2-ad4a-9465ef0d9ae1",
+"company": "Microsoft",
+"title": "Applied Scientist Intern - Spoken-Language Text Generation",
+"location": "Cambridge, UK",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
+"score": 3,
+"tier": "B",
+"posted": 1797350783,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1797353050.3190846,
+"delivery": "board"
+},
+{
 "id": "ls:1db1012e-71c6-49b5-9a0e-3399dce55cea",
 "company": "Robinhood",
 "title": "Software Engineer Intern - Android - Summer 2027",
