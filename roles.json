@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:1db1012e-71c6-49b5-9a0e-3399dce55cea",
+"company": "Robinhood",
+"title": "Software Engineer Intern - Android - Summer 2027",
+"location": "Menlo Park, CA, NYC",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8142961",
+"score": 4,
+"tier": "A",
+"posted": 1789396945,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797295223.5544007,
+"delivery": "board"
+},
+{
 "id": "gh:andurilindustries:5291693007",
 "company": "Anduril Industries",
 "title": "2027 Operational Support Specialist Intern",
