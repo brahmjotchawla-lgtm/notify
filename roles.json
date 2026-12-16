@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:6369b296-deca-4fc6-b75b-97bb602ac76a",
+"company": "Amazon",
+"title": "Systems Development Engineer Intern",
+"location": "Cambridge, UK",
+"url": "https://amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027",
+"score": 6,
+"tier": "B",
+"posted": 1795705820,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1797415627.3816018,
+"delivery": "board"
+},
+{
 "id": "ls:67ddfeb0-f8bd-470d-9b8f-43e57eabbc47",
 "company": "Empire State Realty Trust",
 "title": "AI Intern",
