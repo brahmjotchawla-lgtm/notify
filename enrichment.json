@@ -24580,5 +24580,14 @@
 "pay": null,
 "core_fit": 5,
 "pay_range": null
+},
+"ls:d91a80b0-60b3-441c-b22c-6d4f74a62a9c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
