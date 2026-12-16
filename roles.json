@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:0946307b-1ad5-475c-b2c6-1dc4b2fba5c5",
+"company": "Microsoft",
+"title": "Applied Scientist Intern - AI Agent Safety",
+"location": "Cambridge, UK",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557138802",
+"score": 5,
+"tier": "B",
+"posted": 1797450188,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1797451740.6366286,
+"delivery": "board"
+},
+{
 "id": "ls:e76e74a0-9ae8-4e87-b583-d6915f02d0c1",
 "company": "Meta",
 "title": "Robotics Intern",
