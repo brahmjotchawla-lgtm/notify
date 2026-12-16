@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:67ddfeb0-f8bd-470d-9b8f-43e57eabbc47",
+"company": "Empire State Realty Trust",
+"title": "AI Intern",
+"location": "NYC",
+"url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply",
+"score": 5,
+"tier": "B",
+"posted": 1797379044,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797381312.1061945,
+"delivery": "default"
+},
+{
+"id": "ls:20099be9-071b-41a8-8993-8465bf91d0f6",
+"company": "NVIDIA",
+"title": "Applied Physics ML Research Intern - Summer 2027",
+"location": "Canada, Santa Clara, CA, United States",
+"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
+"score": 5,
+"tier": "B",
+"posted": 1797292800,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1797381312.1061945,
+"delivery": "board"
+},
+{
 "id": "ls:88acbb15-5365-4182-88cf-3b2d8c9e4286",
 "company": "Meta",
 "title": "Optical Engineer Intern - Display Systems Engineering",
