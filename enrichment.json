@@ -24517,5 +24517,29 @@
 40.0,
 45.0
 ]
+},
+"gh:figureai:4736967006": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"core_fit": 2,
+"pay_range": [
+40.0,
+45.0
+]
+},
+"gh:figureai:4736958006": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"core_fit": 2,
+"pay_range": [
+40.0,
+45.0
+]
 }
 }
