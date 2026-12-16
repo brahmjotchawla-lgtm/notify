@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:e76e74a0-9ae8-4e87-b583-d6915f02d0c1",
+"company": "Meta",
+"title": "Robotics Intern",
+"location": "Menlo Park, CA",
+"url": "https://www.metacareers.com/jobs/1019098644606906",
+"score": 3,
+"tier": "A",
+"posted": 1797448130,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797449943.706918,
+"delivery": "default"
+},
+{
 "id": "gh:andurilindustries:5296461007",
 "company": "Anduril Industries",
 "title": "2027 Product Sourcing Engineer Intern",
