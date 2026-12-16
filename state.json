@@ -2,17 +2,17 @@
 "yield_since": "2026-11-23",
 "yield": {
 "greenhouse": {
-"scanned": 29211657,
+"scanned": 29223838,
 "A": 224,
 "B": 91
 },
 "lever": {
-"scanned": 21975,
+"scanned": 21984,
 "A": 4,
 "B": 0
 },
 "ashby": {
-"scanned": 4913015,
+"scanned": 4915089,
 "A": 18,
 "B": 9
 },
@@ -22,19 +22,18 @@
 "B": 24
 },
 "listings_feed": {
-"scanned": 12270989,
+"scanned": 12276094,
 "A": 417,
 "B": 328
 },
 "atom_feed": {
-"scanned": 241100,
+"scanned": 241200,
 "A": 0,
 "B": 1
 }
 },
 "config_hash": "299eeed6aaa43811",
 "season_rates": [
-1.0,
 1.0,
 1.0,
 1.0,
@@ -63,6 +62,7 @@
 0.9987,
 1.0,
 0.9974,
+1.0,
 1.0,
 1.0,
 1.0,
