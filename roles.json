@@ -1,5 +1,85 @@
 [
 {
+"id": "ls:88fbea40-e83c-4282-b349-ee92bb29be3f",
+"company": "Qualcomm",
+"title": "Machine Learning and Artificial Intelligence Engineering Intern",
+"location": "San Diego, CA",
+"url": "https://qualcomm.eightfold.ai/careers/job/446720740525",
+"score": 6,
+"tier": "B",
+"posted": 1789770267,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797495126.2499595,
+"delivery": "board"
+},
+{
+"id": "ls:957e6de9-903c-49f3-b5f8-b7c6c67ad8f4",
+"company": "Qualcomm",
+"title": "Government Technologies Engineering Intern - Qgov",
+"location": "Boulder, CO, San Diego, CA",
+"url": "https://qualcomm.eightfold.ai/careers/job/446720740540",
+"score": 4,
+"tier": "B",
+"posted": 1789770263,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797495126.2499595,
+"delivery": "board"
+},
+{
+"id": "ls:f42b1092-da53-437e-b4bf-be0383fdc5ba",
+"company": "Qualcomm",
+"title": "Software Engineer Intern",
+"location": "San Diego, CA",
+"url": "https://qualcomm.eightfold.ai/careers/job/446720740529",
+"score": 4,
+"tier": "B",
+"posted": 1789770268,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797495126.2499595,
+"delivery": "board"
+},
+{
+"id": "ls:58e2a3a7-5769-484d-bdb1-0eb0638a405d",
+"company": "Qualcomm",
+"title": "Automotive Engineer Intern",
+"location": "San Diego, CA",
+"url": "https://qualcomm.eightfold.ai/careers/job/446720740553",
+"score": 4,
+"tier": "B",
+"posted": 1789770269,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797495126.2499595,
+"delivery": "board"
+},
+{
 "id": "ls:c54fb2a9-d765-4bca-af78-7370ae7da11f",
 "company": "Apple",
 "title": "AI/ML Resident - Human Centered Machine Learning",
