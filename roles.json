@@ -1,5 +1,165 @@
 [
 {
+"id": "ls:c54fb2a9-d765-4bca-af78-7370ae7da11f",
+"company": "Apple",
+"title": "AI/ML Resident - Human Centered Machine Learning",
+"location": "Pittsburgh, PA",
+"url": "https://jobs.apple.com/en-us/details/200700397",
+"score": 5,
+"tier": "A",
+"posted": 1797475878,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797477061.5972748,
+"delivery": "default"
+},
+{
+"id": "ls:91a26100-c8a0-4a7e-8cb4-b3dee25b0072",
+"company": "Apple",
+"title": "AIML Resident - Proactive AI",
+"location": "Cupertino, CA",
+"url": "https://jobs.apple.com/en-us/details/200700423",
+"score": 5,
+"tier": "A",
+"posted": 1797475876,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797477061.5972748,
+"delivery": "default"
+},
+{
+"id": "ls:365a4f58-ffb0-4533-8501-02efceeec941",
+"company": "Apple",
+"title": "AI/ML Resident - Machine Intelligence Neural Design",
+"location": "Cupertino, CA",
+"url": "https://jobs.apple.com/en-us/details/200700015",
+"score": 5,
+"tier": "A",
+"posted": 1797475880,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797477061.5972748,
+"delivery": "default"
+},
+{
+"id": "ls:31e0d081-3906-480a-a65e-2cf895b3d906",
+"company": "Apple",
+"title": "AI/ML Resident - Multimodal Intelligence",
+"location": "Cupertino, CA",
+"url": "https://jobs.apple.com/en-us/details/200700448",
+"score": 5,
+"tier": "A",
+"posted": 1797475878,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797477061.5972748,
+"delivery": "default"
+},
+{
+"id": "ls:10fe903b-be71-4e62-97bf-cb2843b15f07",
+"company": "Apple",
+"title": "AIML Resident - Cellular Software AIML",
+"location": "Sunnyvale, CA",
+"url": "https://jobs.apple.com/en-us/details/200700440",
+"score": 4,
+"tier": "A",
+"posted": 1797475880,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797477061.5972748,
+"delivery": "default"
+},
+{
+"id": "ls:d77a5d10-a5a4-49df-9701-7e019c69b4ec",
+"company": "Apple",
+"title": "AIML Resident - Applied Sensing & Health",
+"location": "Cupertino, CA",
+"url": "https://jobs.apple.com/en-us/details/200700419",
+"score": 3,
+"tier": "A",
+"posted": 1797475878,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797477061.5972748,
+"delivery": "default"
+},
+{
+"id": "ls:22bf44ad-49d4-4d00-9a94-a72ce3a22464",
+"company": "Apple",
+"title": "AIML Resident - Audio Algorithms",
+"location": "Cambridge, MA",
+"url": "https://jobs.apple.com/en-us/details/200700404",
+"score": 3,
+"tier": "A",
+"posted": 1797475878,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797477061.5972748,
+"delivery": "default"
+},
+{
+"id": "ls:b8e605ac-68f2-4e38-a7b3-6e9049c8c977",
+"company": "Amazon",
+"title": "Data Scientist Intern",
+"location": "Seattle, WA",
+"url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
+"score": 3,
+"tier": "A",
+"posted": 1797474308,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797477061.5972748,
+"delivery": "default"
+},
+{
 "id": "gh:figureai:4736969006",
 "company": "Figure",
 "title": "Embedded Software Engineering Intern [Summer 2027]",
