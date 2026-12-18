@@ -25249,5 +25249,14 @@
 52.0,
 52.0
 ]
+},
+"ls:c29d50be-dd12-4b90-8c79-29f69406e007": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
