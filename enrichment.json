@@ -25795,5 +25795,14 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"ls:f6adfce9-f40a-4ce0-b9bc-d3df07a52328": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
