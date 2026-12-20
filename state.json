@@ -2,32 +2,32 @@
 "yield_since": "2026-11-23",
 "yield": {
 "greenhouse": {
-"scanned": 36450828,
+"scanned": 36463093,
 "A": 234,
 "B": 91
 },
 "lever": {
-"scanned": 27175,
+"scanned": 27184,
 "A": 4,
 "B": 0
 },
 "ashby": {
-"scanned": 6142952,
+"scanned": 6145035,
 "A": 18,
 "B": 9
 },
 "workday:NVIDIA": {
-"scanned": 146620,
+"scanned": 146640,
 "A": 41,
 "B": 24
 },
 "listings_feed": {
-"scanned": 15315517,
+"scanned": 15320672,
 "A": 441,
 "B": 340
 },
 "atom_feed": {
-"scanned": 300300,
+"scanned": 300400,
 "A": 0,
 "B": 2
 }
