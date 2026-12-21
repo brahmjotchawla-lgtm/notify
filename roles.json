@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:47975ba8-2ff8-410c-8b5a-20aa8d9c7619",
+"company": "Microsoft",
+"title": "Applied Scientist Intern - Multi-Person Tracking",
+"location": "Cambridge, UK",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
+"score": 3,
+"tier": "B",
+"posted": 1797866817,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "tierb",
+"found": 1797867840.226823,
+"delivery": "board"
+},
+{
 "id": "ls:ce1d8d7a-38fb-40d8-8550-4a7f059a62ea",
 "company": "Amazon",
 "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
