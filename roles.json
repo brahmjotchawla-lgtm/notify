@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:f4567877-4701-4e50-8d76-012ac49d7942",
+"company": "New Western Acquisitions",
+"title": "Software Development Intern",
+"location": "Irving, TX",
+"url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply",
+"score": 4,
+"tier": "B",
+"posted": 1797880420,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797882284.8106601,
+"delivery": "default"
+},
+{
 "id": "ls:47975ba8-2ff8-410c-8b5a-20aa8d9c7619",
 "company": "Microsoft",
 "title": "Applied Scientist Intern - Multi-Person Tracking",
