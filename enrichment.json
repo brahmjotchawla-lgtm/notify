@@ -26539,5 +26539,23 @@
 24.65,
 29.0
 ]
+},
+"ls:c383e0a7-a677-4277-bae2-f8c9e484b5ec": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
+},
+"ls:519dc640-aa79-40bf-9493-b8933be99d27": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
