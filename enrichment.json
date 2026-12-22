@@ -26527,5 +26527,17 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"gh:robinhood:8207970": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 26.825,
+"core_fit": 1,
+"pay_range": [
+24.65,
+29.0
+]
 }
 }
