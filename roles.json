@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:a0a02532-ec0f-424b-9525-a75261511079",
+"company": "QuEra Computing",
+"title": "Applied AI Engineer Intern",
+"location": "Boston, MA",
+"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+"score": 6,
+"tier": "B",
+"posted": 1798031824,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "$40-45/hr",
+"bigco": false,
+"geo": "us",
+"found": 1798042534.168412,
+"delivery": "default"
+},
+{
 "id": "ls:eaff9ecc-2278-4315-8472-d181af106d6a",
 "company": "Huawei",
 "title": "Researcher, Digital Agents Intern",
