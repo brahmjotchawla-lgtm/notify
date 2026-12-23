@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:7f156bfa-3e0c-4c24-8227-8e791b3cd474",
+"company": "Mistral AI",
+"title": "Applied Scientist Intern",
+"location": "London, UK, \u00cele-de-France, France",
+"url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c/application?embed=true",
+"score": 3,
+"tier": "B",
+"posted": 1797984000,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1798069001.376208,
+"delivery": "board"
+},
+{
 "id": "ls:a0a02532-ec0f-424b-9525-a75261511079",
 "company": "QuEra Computing",
 "title": "Applied AI Engineer Intern",
