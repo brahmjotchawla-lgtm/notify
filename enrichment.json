@@ -26863,5 +26863,14 @@
 20.0,
 20.0
 ]
+},
+"ls:8f655524-9453-4c27-8dad-18456eb31071": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
