@@ -27301,5 +27301,17 @@
 18.0,
 50.0
 ]
+},
+"ls:01eff99c-f5e2-4aff-8677-102d318b3d06": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 34.0,
+"core_fit": 2,
+"pay_range": [
+18.0,
+50.0
+]
 }
 }
