@@ -29227,5 +29227,14 @@
 "pay": null,
 "core_fit": 0,
 "pay_range": null
+},
+"gh:engineersgate:8521152": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"core_fit": 3,
+"pay_range": null
 }
 }
