@@ -1,5 +1,23 @@
 [
 {
+"id": "at:https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+"company": "Engineers Gate",
+"title": "Quantitative Researcher Intern",
+"location": "",
+"url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+"score": 4,
+"tier": "B",
+"posted": 1798577187.0,
+"published": 0,
+"terms": null,
+"season": "",
+"pay": "",
+"bigco": false,
+"geo": "unknown",
+"found": 1798577363.871037,
+"delivery": "default"
+},
+{
 "id": "ls:18fc0209-e9e6-4e36-9afa-fc72861bca01",
 "company": "Sephora",
 "title": "Applied AI & Automation Intern",
