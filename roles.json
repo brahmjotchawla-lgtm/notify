@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:18fc0209-e9e6-4e36-9afa-fc72861bca01",
+"company": "Sephora",
+"title": "Applied AI & Automation Intern",
+"location": "SF",
+"url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors",
+"score": 5,
+"tier": "B",
+"posted": 1798281253,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "$30/hr",
+"bigco": false,
+"geo": "us",
+"found": 1798521961.9587617,
+"delivery": "default"
+},
+{
 "id": "ls:7f156bfa-3e0c-4c24-8227-8e791b3cd474",
 "company": "Mistral AI",
 "title": "Applied Scientist Intern",
