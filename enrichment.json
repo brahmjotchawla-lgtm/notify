@@ -29605,5 +29605,29 @@
 17.5,
 21.5
 ]
+},
+"ls:102703bf-9f5d-4b55-b9f0-ebc0623ac0dc": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 19.5,
+"core_fit": 4,
+"pay_range": [
+17.5,
+21.5
+]
+},
+"ls:9935aa14-83b8-40e3-986a-50d68aed06e6": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 19.5,
+"core_fit": 1,
+"pay_range": [
+17.5,
+21.5
+]
 }
 }
