@@ -1,5 +1,45 @@
 [
 {
+"id": "ls:f8c4f452-f93e-4188-a563-65cf8bb02790",
+"company": "Paylocity",
+"title": "Machine Learning Engineer Intern",
+"location": "Rochester, NY",
+"url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853",
+"score": 6,
+"tier": "B",
+"posted": 1796418082,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "$30.25/hr",
+"bigco": false,
+"geo": "us",
+"found": 1798605716.490248,
+"delivery": "board"
+},
+{
+"id": "ls:60c0b1d6-bda5-4811-92ec-728d03e44766",
+"company": "Mobius Logic",
+"title": "Computational Research & Autonomous Systems Intern",
+"location": "Remote in USA",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845",
+"score": 5,
+"tier": "B",
+"posted": 1798499017,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1798605716.490248,
+"delivery": "default"
+},
+{
 "id": "ls:aab39075-904c-466f-888b-8e402f885958",
 "company": "Intuitive Surgical",
 "title": "Reinforcement Learning Engineer Intern",
