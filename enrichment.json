@@ -30271,5 +30271,17 @@
 25.0,
 30.0
 ]
+},
+"ls:ef8e18f8-fd89-45e7-85e9-819c8df026ee": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 20.0,
+"core_fit": 4,
+"pay_range": [
+20.0,
+20.0
+]
 }
 }
