@@ -30406,5 +30406,14 @@
 44.0,
 44.0
 ]
+},
+"ls:6ad29600-4b23-4ec1-9c26-8a41dbc7b90e": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"core_fit": 0,
+"pay_range": null
 }
 }
